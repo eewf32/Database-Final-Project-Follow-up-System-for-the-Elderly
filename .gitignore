@@ -1,0 +1,4 @@
+.DS_Store
+app/.env
+app/node_modules/
+SQL-VPS-Deploy.zip

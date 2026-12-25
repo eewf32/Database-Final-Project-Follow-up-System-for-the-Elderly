@@ -1,0 +1,14 @@
+{
+  "name": "community-elderly-followup-system",
+  "version": "1.0.0",
+  "description": "社区老年人健康随访管理系统（SQL Server + Node.js Express）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mssql": "^11.0.1"
+  }
+}
